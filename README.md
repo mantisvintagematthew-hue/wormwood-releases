@@ -4,7 +4,7 @@ A modular synthesizer for Windows x64 and Apple silicon Macs. Play the standalon
 
 **[Browse releases and downloads](https://github.com/mantisvintagematthew-hue/wormwood-releases/releases)**
 
-Under **Assets**, choose the ZIP for your computer. If no release is listed, the first build is still pending. GitHub's automatic source archives contain only this downloads page.
+Under **Assets**, choose the ZIP for your computer. GitHub’s automatic source archives contain only the downloads page and its images.
 
 | Download | Includes |
 | --- | --- |
@@ -12,6 +12,20 @@ Under **Assets**, choose the ZIP for your computer. If no release is listed, the
 | `wormwood-macOS-arm64.zip` | VST3, Audio Unit and standalone app |
 
 Extract the entire ZIP and follow INSTALL.txt. These beta builds are unsigned on Windows and ad-hoc signed on macOS. Your operating system may block them. If that happens, please report the message.
+
+## Inside wormwood
+
+**Concert Keys** mixes two oscillators. Adjust brightness, hammer, decay and release above the keyboard, or edit the patch directly on the canvas.
+
+![Concert Keys with Body and Hammer oscillators wired through the mixer and filter to Output](screenshots/Concert.png)
+
+**Preset browser** — Search 120 factory instruments by name or number, or narrow the list by folder, tag and family.
+
+![Factory preset browser with 120 results and Concert Keys selected](screenshots/Factory.png)
+
+**Node library** — Right-click the canvas, choose **Add Node** and search for a sound or effect.
+
+![Node library showing delay choices including stereo, tape and ping-pong delay](screenshots/Search.png)
 
 ## Try a patch
 
